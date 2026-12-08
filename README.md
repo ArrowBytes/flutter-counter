@@ -1,16 +1,34 @@
-# fluuter_basic_counter
+# ✨ Flutter Glass Counter
 
-A new Flutter project.
+A counter app that goes beyond the Flutter template: a **glassmorphism** card over an **animated radial-gradient background**, with smooth number transitions and haptic feedback.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Frosted-glass card built with `BackdropFilter` and `ImageFilter.blur`
+- Continuously animated radial-gradient background
+- `AnimatedSwitcher` transition every time the number changes
+- Haptic feedback on increment (light) and reset (medium)
+- Material 3 styling
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## What I practised
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Explicit animations with `AnimationController` and `AnimatedBuilder`
+- Implicit animations with `AnimatedSwitcher`
+- Blur and layering effects with `Stack` and `BackdropFilter`
+- Platform services (`HapticFeedback`)
+
+## Run it
+
+Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart 3).
+
+```bash
+git clone https://github.com/ArrowBytes/flutter_counter.git
+cd flutter_counter
+flutter pub get
+flutter run
+```
+
+Runs on Android, iOS, web and desktop.
